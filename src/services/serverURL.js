@@ -1,1 +1,1 @@
-export const serverURL="https://resume-server-ql7a.onrender.com"
+export const serverURL="https://resume-server-ql7a.onrender.com/"
